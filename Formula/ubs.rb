@@ -1,9 +1,9 @@
 class Ubs < Formula
   desc "Ultimate Bug Scanner meta-runner"
   homepage "https://github.com/Dicklesworthstone/ultimate_bug_scanner"
-  version "5.5.26"
-  url "https://github.com/Dicklesworthstone/ultimate_bug_scanner/releases/download/v5.5.26/ubs"
-  sha256 "db9ce86687ca6992109583329c3e77decd4990122bc6d11840f8c2ff443fcdd5"
+  version "5.5.28"
+  url "https://github.com/Dicklesworthstone/ultimate_bug_scanner/releases/download/v5.5.28/ubs"
+  sha256 "e35141aff2e4b52889326af3abe80b1c275b5a289462cc98f2d8cf8c96c1507b"
   license "MIT"
 
   depends_on "bash"
@@ -12,7 +12,7 @@ class Ubs < Formula
   depends_on "ripgrep"
 
   resource "ubs-daemon" do
-    url "https://github.com/Dicklesworthstone/ultimate_bug_scanner/releases/download/v5.5.26/ubs-daemon"
+    url "https://github.com/Dicklesworthstone/ultimate_bug_scanner/releases/download/v5.5.28/ubs-daemon"
     sha256 "281364f76d8afc3bbdf5e4f22afa5daf6905a38bb149478c79140370c6595f7f"
   end
 
