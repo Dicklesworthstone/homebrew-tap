@@ -4,31 +4,31 @@
 class Dcg < Formula
   desc "Destructive Command Guard - Safety rails for AI coding agents"
   homepage "https://github.com/Dicklesworthstone/destructive_command_guard"
-  version "0.18.0"
+  version "0.18.1"
   # Upstream uses the MIT license with an additional OpenAI/Anthropic rider.
   license :cannot_represent
 
   on_macos do
     on_intel do
       url "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v#{version}/dcg-x86_64-apple-darwin.tar.xz"
-      sha256 "b573f57631d94460cc1c26ee46c0aa73b94874608045e7f9a1e268f348679642"
+      sha256 "8f5ce3d72d6c8205ba29341867bf203fe23d6d1f47a796b6af9ffa3ba9968068"
     end
 
     on_arm do
       url "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v#{version}/dcg-aarch64-apple-darwin.tar.xz"
-      sha256 "92dfa89527024504d07130656a20d8d30fd4b4e74529b4d4d6273dfecb46a72b"
+      sha256 "352f2413806c1361b8859f90d4d851fd23bf90001f32a1c49a23dc33ec1f02ab"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v#{version}/dcg-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "1627052540da7155bdcf92318723bdc6969881749dd6341ade9f15cf6ef286fb"
+      sha256 "ef067df4607f3abfd2da467a28048b8da6a91790f4ad9b51b9f95c14a70ad53a"
     end
 
     on_arm do
       url "https://github.com/Dicklesworthstone/destructive_command_guard/releases/download/v#{version}/dcg-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "895fcc29dee687065dae902421081840846be578afb10f9b4a181dfdd3c65895"
+      sha256 "37f5d83efbcc270bf6d9cf6619a2fce2cfd76c1af7121c5bec75f6bfd8c7733b"
     end
   end
 
