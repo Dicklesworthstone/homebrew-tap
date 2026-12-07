@@ -4,26 +4,26 @@
 class Cass < Formula
   desc "Cross-agent session search - index and search AI coding agent conversations"
   homepage "https://github.com/Dicklesworthstone/coding_agent_session_search"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Dicklesworthstone/coding_agent_session_search/releases/download/v#{version}/cass-darwin-arm64.tar.gz"
-      sha256 "9f545193dee6061584919367209e3c0471cafe82b481d04e74f91ca963d057fd"
+      sha256 "07da350fe384e18df003b3a0d3473c4542fe9a447312404ca917587ee79d2519"
     end
-    # No Intel macOS build is published for cass v0.11.0.
+    # No Intel macOS build is published for cass v0.12.0.
     # Intel macOS users should use the upstream install script with --from-source.
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Dicklesworthstone/coding_agent_session_search/releases/download/v#{version}/cass-linux-amd64.tar.gz"
-      sha256 "d7b3804847c0b39dd3831e82e4a40d85549147147196810805638f211c5c9812"
+      sha256 "c30cb7db027279622759f84eb382277e83e78119f443fe0f016dcdf8a08c82de"
     end
     on_arm do
       url "https://github.com/Dicklesworthstone/coding_agent_session_search/releases/download/v#{version}/cass-linux-arm64.tar.gz"
-      sha256 "9ed27b62007d25b1f67feba4208e99dcb53f478d8c13264f7d12aa244472904b"
+      sha256 "3339cb592a2bd04f9a9d05e1ac3eda78a91155479ea38a3cb3f5e239e5380e93"
     end
   end
 
