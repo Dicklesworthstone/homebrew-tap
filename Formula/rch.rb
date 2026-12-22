@@ -1,27 +1,27 @@
 class Rch < Formula
   desc "Remote Compilation Helper for AI coding agents"
   homepage "https://github.com/Dicklesworthstone/remote_compilation_helper"
-  version "2.1.47"
+  version "2.1.48"
   # Upstream uses the MIT license with an additional OpenAI/Anthropic rider.
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/Dicklesworthstone/remote_compilation_helper/releases/download/v#{version}/rch-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "4f91467c886abba559ad07d06e443418caf7645d83985c319e102bbe6e21f346"
+      sha256 "37b95dc373bad6f34ab21f2186e4f7ef040c10a14fb74b60039ef5ff075a7d39"
     end
-    # No Intel macOS build is published for rch v2.1.47.
+    # No Intel macOS build is published for rch v2.1.48.
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Dicklesworthstone/remote_compilation_helper/releases/download/v#{version}/rch-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8d3e6ceeada61e644c5c9b34b8f7882fa30975f5d3148233db0fdfa469de169b"
+      sha256 "2368e7c3dcdc2b7284ce70bcb19707e2f66c01fa3038a30e8548a8af691b998b"
     end
 
     on_arm do
       url "https://github.com/Dicklesworthstone/remote_compilation_helper/releases/download/v#{version}/rch-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "03fca281dacc27a6b50530f16308bf70ff3f1b7b80aadfef6c6fd2f818e23d13"
+      sha256 "b590ea4af4d2b4fe611ddacdcdb930f05cdcb91023f3642524f0274ead96eddd"
     end
   end
 
