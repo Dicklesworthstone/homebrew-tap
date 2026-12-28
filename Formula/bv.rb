@@ -5,21 +5,21 @@
 class Bv < Formula
   desc "Graph-aware task management TUI for beads projects"
   homepage "https://github.com/Dicklesworthstone/beads_viewer"
-  version "0.29.1"
+  version "0.30.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_darwin_amd64.tar.gz"
-      sha256 "9c43a830cb7fdc893719564a11036f5c86763cc1c18fe61794601ef66a01a184"
+      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.30.0/bv_0.30.0_darwin_amd64.tar.gz"
+      sha256 "993cb448454eb87a230802aaea80211219867b859c5d26504229e01979820885"
 
       define_method(:install) do
         bin.install "bv"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_darwin_arm64.tar.gz"
-      sha256 "ab7f37418d972ca30d4160736e1f03792340dffe3b64c7a8fb02cea3e0c8617c"
+      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.30.0/bv_0.30.0_darwin_arm64.tar.gz"
+      sha256 "e1405d205223dd4f638af1d6589d70894e99c022cad9bb059bfe1b93418af966"
 
       define_method(:install) do
         bin.install "bv"
@@ -29,15 +29,15 @@ class Bv < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_linux_amd64.tar.gz"
-      sha256 "08a1098406d8f3ef81ac2b692118a8cc59e8c36b4adcf86b1e3612e27887ca4b"
+      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.30.0/bv_0.30.0_linux_amd64.tar.gz"
+      sha256 "057bf712c4fa4992fcba0ffba9cdd4b07388d5c572c59e218ab1db6faf1a1b51"
       define_method(:install) do
         bin.install "bv"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.29.1/bv_0.29.1_linux_arm64.tar.gz"
-      sha256 "a070ae2ad47df8607cbe4337820d0fc70b9f24dda3ee5383ff37c1a675a0dde6"
+      url "https://github.com/Dicklesworthstone/beads_viewer/releases/download/v0.30.0/bv_0.30.0_linux_arm64.tar.gz"
+      sha256 "020f9bddcadfdcc38560dfa9209e998aff92fa53d643046a6ed5d3d7270d4237"
       define_method(:install) do
         bin.install "bv"
       end
